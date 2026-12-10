@@ -80,7 +80,7 @@ const Login = () => {
     return (
         <div className="login-container">
             <Card title="Iniciar Sesión" className="login-card">
-                <img src="/asesorhub/logo.svg" alt="Logo" className="login-logo" />
+                <img src="/logo.svg" alt="Logo" className="login-logo" />
                 {displayMessage && (
                     <Message
                         severity={isLocked ? 'warn' : 'error'}
